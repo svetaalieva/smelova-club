@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Макет «шоколад + референс» — Женский клуб Анастасии Смеловой</title>
+<meta name="description" content="Дружба, встречи и вдохновение для женщин по всему миру. Клуб ведёт Анастасия Смелова, Mrs. North America 2025.">
+<meta name="theme-color" content="#241A16">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+/* шрифты с нашего сервера, те же файлы, что у мини-приложения */
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url(app/fonts/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-jNM8Efs.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url(app/fonts/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-iNM8.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url(app/fonts/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url(app/fonts/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url(app/fonts/xn7gYHE41ni1AdIRggOxSuXd.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url(app/fonts/xn7gYHE41ni1AdIRggexSg.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* Макет: наполнение и порядок блоков — из референса заказчицы, оформление — шоколадный мрамор, стекло и золото. */
+:root{
+  --bg:#241A16; --deep:#1A1210; --surface:#33261F;
+  --ivory:#F4EAE1; --text:#E8DCD3; --muted:#CDBCB1;
+  --gold:#D8B49C; --line:rgba(244,234,225,.14);
+  --foil:linear-gradient(105deg,#A8834B 0%,#E0C38C 26%,#FBF0D3 45%,#D2AE70 63%,#9A7744 100%);
+  --ring:conic-gradient(from 210deg,#C9A46A,#F3DFC0,#E7B9B0,#C9A46A,#EBCFA0,#C9A46A);
+  --glass:rgba(30,20,16,.55); --glass-bd:rgba(244,234,225,.14);
+  --glass-sh:0 40px 80px -40px rgba(0,0,0,.75);
+  --alt:rgba(255,226,200,.06);
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:Manrope,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --gut:clamp(16px,4.4vw,64px); --max:1240px; --nav:76px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:#241913;color:var(--text);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* фон: мягкий шоколадный шёлк — тёплые пятна света и лёгкое зерно, без прожилок */
+body::before{content:'';position:fixed;inset:0;z-index:-2;pointer-events:none;background:
+  radial-gradient(60vw 50vh at 12% 8%,rgba(190,128,90,.26),transparent 70%),
+  radial-gradient(55vw 60vh at 92% 38%,rgba(140,84,58,.30),transparent 70%),
+  radial-gradient(50vw 45vh at 25% 92%,rgba(214,166,122,.14),transparent 70%),
+  radial-gradient(40vw 40vh at 70% 100%,rgba(120,70,48,.25),transparent 70%),
+  linear-gradient(160deg,#35251d 0%,#271b15 45%,#2f2019 100%)}
+body::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ivory);margin:0;letter-spacing:-.01em}
+em{font-style:italic;font-weight:300}
+.foil{background-image:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-right:.05em}
+.ico{width:14px;height:14px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.glass{background:var(--glass);backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);border:1px solid var(--glass-bd)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:transform .4s var(--ease),box-shadow .4s var(--ease),background-color .4s,color .4s}
+.btn--gold{background:var(--foil);color:var(--deep);box-shadow:0 14px 34px -14px rgba(0,0,0,.7)}
+.btn--gold:hover{transform:translateY(-2px);box-shadow:0 22px 44px -18px rgba(216,180,156,.5)}
+.btn--ghost{border:1px solid rgba(244,234,225,.38);color:var(--ivory);background:rgba(26,18,16,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn--ghost:hover{background:var(--ivory);color:var(--deep)}
+
+/* шапка: ссылки, логотип по центру, кнопка */
+.nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--nav);background:rgba(26,18,16,.55);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border-bottom:1px solid var(--line)}
+.nav .wrap{height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.nav__links{display:flex;gap:28px;justify-self:center}
+.nav__links a{font:500 13px/1 var(--sans);letter-spacing:.04em;text-decoration:none;color:var(--text);transition:color .3s}
+.nav__links a:hover{color:var(--ivory)}
+.logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font:400 23px/1 var(--serif);color:var(--ivory);justify-self:center}
+.nav .logo{justify-self:start}
+.logo img{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 1px rgba(216,180,156,.55)}
+.nav__cta{justify-self:end;min-height:42px;padding:0 20px;font-size:11px}
+.burger{display:none;justify-self:end;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ivory);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:6px}
+.burger i{display:block;width:18px;height:1px;background:currentColor;transition:transform .4s var(--ease)}
+.nav.open .burger i:first-child{transform:translateY(3.5px) rotate(45deg)}
+.nav.open .burger i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+
+/* первый экран */
+.hero{padding:calc(var(--nav) + 20px) 0 0}
+.hero__card{position:relative;display:grid;grid-template-rows:1fr auto;min-height:min(80vh,740px);border-radius:36px;overflow:hidden;border:1px solid var(--glass-bd);box-shadow:var(--glass-sh)}
+.hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:15% 30%}
+.hero__card::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(20,10,8,0) 28%,rgba(20,10,8,.32) 56%,rgba(20,10,8,.55) 100%),linear-gradient(0deg,rgba(18,11,9,.88) 0,rgba(18,11,9,0) 30%)}
+.hero__body{position:relative;z-index:1;justify-self:end;align-self:center;width:min(560px,52%);padding:clamp(32px,4vw,64px) clamp(24px,5vw,64px) clamp(32px,4vw,64px) 0}
+.hero h1{font-size:clamp(46px,5.6vw,86px);line-height:.94}
+.hero h1 em{display:block}
+.hero__lead{margin-top:20px;font-size:16.5px;line-height:1.6;color:var(--ivory);max-width:500px;text-wrap:pretty}
+.hero__btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+/* кружки «актуального» */
+.stories{padding:clamp(24px,3vw,36px) 0 0}
+.stories__row{display:flex;justify-content:center;gap:clamp(16px,3vw,44px);overflow-x:auto;scrollbar-width:none;padding-bottom:6px}
+.stories__row::-webkit-scrollbar{display:none}
+.story{flex:none;display:grid;justify-items:center;gap:10px;text-decoration:none;font:500 12.5px/1.2 var(--sans);letter-spacing:.03em;color:var(--ivory)}
+.story__ring{width:clamp(72px,7.6vw,92px);aspect-ratio:1;border-radius:50%;padding:3px;background:var(--ring);transition:transform .5s var(--ease)}
+.story:hover .story__ring{transform:scale(1.05)}
+.story__ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--bg)}
+
+.sec{padding:clamp(48px,5.5vw,80px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;margin-bottom:22px;font:600 11px/1.4 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before{content:'';width:6px;height:6px;transform:rotate(45deg);background:currentColor}
+
+/* Анастасия */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,7vw,110px);align-items:center}
+.about h2{font-size:clamp(38px,4.6vw,66px);line-height:1.02}
+.about h2 span{display:block}
+.about__text p{margin-top:22px;font-size:18px;line-height:1.65;max-width:560px}
+.about__text p + p{color:var(--text)}
+.about__text .sign{margin-top:36px;font:400 clamp(34px,3.2vw,48px)/1.05 var(--serif);color:var(--ivory)}
+.frame{padding:5px;border-radius:36px;background:var(--ring);box-shadow:var(--glass-sh)}
+.frame img{width:100%;border-radius:31px;aspect-ratio:1377/1968;object-fit:cover}
+
+/* что внутри: карточки ложатся одна на другую при прокрутке */
+.inside__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:28px;margin-bottom:clamp(32px,4vw,52px)}
+.inside h2{font-size:clamp(42px,5.4vw,78px);line-height:1}
+.inside__head p{font-size:17px;max-width:460px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.tile{display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:var(--glass);border:1px solid var(--glass-bd);box-shadow:var(--glass-sh);backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15)}
+.tile__media{position:relative;flex:none;height:clamp(220px,22vw,300px);background:var(--deep)}
+.tile--sched .tile__body{padding-top:14px}
+.tile__media img,.tile__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile__tag{position:absolute;left:16px;top:16px;padding:7px 12px;border-radius:999px;background:rgba(26,18,16,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:600 10.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ivory)}
+.tile__body{padding:clamp(20px,2.2vw,28px)}
+.tile__n{font:600 11px/1 var(--sans);letter-spacing:.2em;color:var(--gold)}
+.tile h3{font-size:clamp(26px,2.3vw,34px);line-height:1.05;margin:10px 0 8px}
+.tile p{font-size:14.5px;color:var(--text);max-width:520px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:18px 0 0;padding:0}
+.tile--feature{grid-column:1/-1;flex-direction:row}
+.tile--feature .feat__body{flex:1 0 auto}
+.tile--feature .sched__media{flex:0 0 44%;height:auto;min-height:clamp(340px,30vw,420px)}
+.feat__body{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,44px);align-items:end;padding:clamp(24px,3vw,44px)}
+.feat__body .sched,.feat__body .tile__body{padding:0}
+.sched__media{position:relative;flex:none;height:clamp(220px,22vw,300px)}
+.sched__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+
+.sched{position:relative}
+.tile .sched__big{display:flex;align-items:baseline;gap:12px;font:300 clamp(72px,7vw,108px)/.9 var(--serif);color:var(--ivory);margin:0}
+.sched__big small{font-size:.32em;letter-spacing:.02em}
+.sched__big .foil{font-weight:400}
+.tile .sched__lead{margin-top:10px;font-size:15px;color:var(--text);max-width:280px}
+.sched__times{list-style:none;margin:22px 0 0;padding:0}
+.sched__times li{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--text)}
+.sched__times b{font:400 24px/1 var(--serif);color:var(--ivory)}
+.chips li{padding:9px 16px;border-radius:999px;border:1px solid rgba(216,180,156,.4);font:500 13px/1 var(--sans);color:var(--ivory)}
+
+/* как вступить */
+.join{background:linear-gradient(180deg,transparent 0,var(--alt) 160px,var(--alt) calc(100% - 160px),transparent 100%)}
+.join__grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,7vw,110px);align-items:center}
+.join h2{font-size:clamp(40px,4.8vw,70px);line-height:1.02}
+.steps{list-style:none;margin:40px 0 0;padding:0;counter-reset:step}
+.steps li{counter-increment:step;display:grid;grid-template-columns:62px minmax(0,1fr);column-gap:16px;padding:24px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(step) ".";grid-row:span 2;font:300 46px/1 var(--serif);background-image:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps b{font:600 16px/1.35 var(--sans);color:var(--ivory)}
+.steps span{margin-top:6px;font-size:15px;color:var(--muted)}
+.steps a{color:var(--gold);text-underline-offset:3px}
+.join__ph{border-radius:32px;overflow:hidden;border:1px solid var(--glass-bd);box-shadow:var(--glass-sh)}
+.join__ph img{width:100%;aspect-ratio:2/3;object-fit:cover}
+
+/* финал и подвал */
+.closing{padding:clamp(48px,5.5vw,80px) 0 clamp(28px,4vw,44px)}
+.closing__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,4vw,40px)}
+.closing h2{font-size:clamp(44px,5.8vw,88px);line-height:.98}
+.closing__head p{margin-top:14px;font-size:17px}
+.closing__ph{border-radius:32px;overflow:hidden;border:1px solid var(--glass-bd);box-shadow:var(--glass-sh)}
+.closing__ph img{width:100%;aspect-ratio:2/1;object-fit:cover}
+.footer{margin-top:clamp(40px,6vw,72px);padding:clamp(26px,4vw,44px);border-radius:32px;display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:32px}
+.footer__about .logo{justify-self:start}
+.footer__about p{margin-top:16px;font:400 22px/1.2 var(--serif);color:var(--ivory);max-width:320px}
+.footer h3{font:600 10.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14px}
+.footer a{text-decoration:none;transition:color .3s}
+.footer a:hover{color:var(--ivory)}
+.footer small{display:block;font-size:12.5px;color:var(--muted)}
+.copy{grid-column:1/-1;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.actionbar{display:none}
+
+/* появление при прокрутке */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  :root{--nav:64px}
+  .nav .wrap{grid-template-columns:1fr auto}
+  .logo{justify-self:start;font-size:21px}
+  .nav__cta{display:none}
+  .burger{display:flex}
+  .nav__links{position:absolute;top:var(--nav);left:0;right:0;flex-direction:column;gap:0;padding:8px var(--gut) 20px;background:rgba(26,18,16,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .4s var(--ease),transform .4s var(--ease),visibility 0s .4s}
+  .nav.open .nav__links{opacity:1;visibility:visible;transform:none;transition:opacity .4s var(--ease),transform .4s var(--ease)}
+  .nav__links a{font:400 30px/1.2 var(--serif);padding:10px 0;color:var(--ivory)}
+  .hero{padding-top:calc(var(--nav) + 12px)}
+  .hero__card{display:block;min-height:0;border-radius:30px}
+  .hero__img{position:relative;height:auto;aspect-ratio:1/1.08;object-position:12% 30%}
+  .hero__card::after{display:none}
+  .hero__body{width:auto;padding:28px 22px 0}
+  .hero__btns .btn{flex:1 1 200px}
+    .stories__row{justify-content:flex-start}
+  .about,.join__grid,.inside__head{grid-template-columns:1fr}
+  .frame{max-width:420px;margin:0 auto;width:100%}
+  .join__ph{order:-1}
+  .join__ph img{aspect-ratio:4/5}
+  .tiles{grid-template-columns:1fr}
+  .tile--feature{flex-direction:column}
+  .tile--feature .sched__media{flex:none;min-height:0;height:340px}
+  .feat__body{grid-template-columns:1fr}
+  .tile--tall,    .tile__media,    .hero__body{padding-bottom:28px}
+  .closing__head .btn{width:100%}
+  .closing__ph img{aspect-ratio:3/2}
+  .footer{grid-template-columns:1fr 1fr}
+  .footer__about{grid-column:1/-1}
+  .actionbar{display:block;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:60;padding:7px;border-radius:999px;background:rgba(26,18,16,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--glass-bd)}
+  .actionbar .btn{width:100%}
+  .actionbar{transform:translateY(160%);opacity:0;transition:transform .5s var(--ease),opacity .4s}
+  .actionbar.show{transform:none;opacity:1}
+  body{padding-bottom:86px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="icons/logo.png" alt="">Женский клуб</a>
+    <nav class="nav__links" aria-label="Основное меню">
+      <a href="#anastasia">Анастасия</a>
+      <a href="#inside">Внутри клуба</a>
+      <a href="#join">Как вступить</a>
+    </nav>
+    <a class="btn btn--gold nav__cta" href="https://t.me/SmelovaNastasiBot" target="_blank" rel="noopener">Вступить в клуб</a>
+    <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero__card">
+        <img class="hero__img" src="photos/ref-hero.jpg" alt="Анастасия Смелова" fetchpriority="high">
+        <div class="hero__body">
+          <h1 id="hero-h">Женский клуб <em class="foil">Анастасии Смеловой</em></h1>
+          <p class="hero__lead">Женский клуб — пространство поддержки, вдохновения и роста, где каждая может быть собой. Мы проводим встречи и нетворкинги в разных городах, лекции со спикерами, тренировки и практики для души, тела и развития. Здесь рождаются дружба, идеи и совместные проекты, потому что вместе женщины способны на большее.</p>
+          <div class="hero__btns">
+            <a class="btn btn--gold" href="https://t.me/SmelovaNastasiBot" target="_blank" rel="noopener">Вступить в клуб <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#anastasia">Об Анастасии</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stories" aria-label="Актуальное">
+    <div class="wrap stories__row">
+      <a class="story" href="#anastasia"><span class="story__ring"><img src="photos/story-anastasia-black.jpg" alt="" loading="lazy"></span>Анастасия</a>
+      <a class="story" href="#t-meet"><span class="story__ring"><img src="photos/story-meet-moscow.jpg" alt="" loading="lazy"></span>Встречи</a>
+      <a class="story" href="#t-online"><span class="story__ring"><img src="photos/story-community.jpg" alt="" loading="lazy"></span>Комьюнити</a>
+      <a class="story" href="#t-speakers"><span class="story__ring"><img src="photos/story-speakers.jpg" alt="" loading="lazy"></span>Спикеры</a>
+      <a class="story" href="#t-train"><span class="story__ring"><img src="photos/story-training.jpg" alt="" loading="lazy"></span>Тренировки</a>
+    </div>
+  </section>
+
+  <section class="sec" id="anastasia" aria-labelledby="anastasia-h">
+    <div class="wrap about">
+      <div class="about__text reveal">
+        <span class="eyebrow">Основательница</span>
+        <h2 id="anastasia-h">Анастасия Смелова. <span class="foil">Mrs. North America 2025, мама четверых, живёт в Майами.</span></h2>
+        <p>Клуб вырос из дружбы. На международном конкурсе красоты встретились женщины из разных стран и не захотели терять друг друга: созванивались, поддерживали, прилетали в гости.</p>
+        <p>Теперь в этот круг можно войти и вам. Анастасия ведёт клуб сама: делится своими техниками, отвечает на вопросы и собирает участниц на встречи.</p>
+        <p class="sign">Real people. <em class="foil">Real life.</em></p>
+      </div>
+      <figure class="frame reveal" style="margin:0"><img src="photos/about-black.jpg" alt="Анастасия Смелова" loading="lazy" style="object-position:50% 35%"></figure>
+    </div>
+  </section>
+
+  <section class="sec inside" id="inside" aria-labelledby="inside-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="inside__head reveal">
+        <h2 id="inside-h">Что внутри <em class="foil">клуба</em></h2>
+        <p>Одна подписка вместо разрозненных приложений, курсов и тренировок. Всё в одном закрытом канале.</p>
+      </div>
+      <div class="tiles">
+        <article class="tile tile--sched tile--feature reveal" id="t-train">
+          <div class="sched__media"><video data-src="photos/clip-train.mp4" poster="photos/clip-train.jpg" muted loop playsinline preload="none" aria-label="Фрагмент тренировки из клуба"></video><span class="tile__tag">Тренировка из клуба</span></div>
+          <div class="feat__body">
+            <div class="sched">
+              <p class="sched__big"><span class="foil">20</span><small>минут</small></p>
+              <p class="sched__lead">общая онлайн-тренировка с Анастасией и подругами из разных стран — каждую неделю</p>
+              <ul class="sched__times">
+                <li><span>Москва · Стамбул</span><b>19:00</b></li>
+                <li><span>Самара · Дубай</span><b>20:00</b></li>
+                <li><span>Майами</span><b>11:00</b></li>
+              </ul>
+            </div>
+            <div class="tile__body"><span class="tile__n">01</span><h3>Тренировки онлайн</h3><p>А в любое удобное время — видеокомплексы в канале. Повторяйте дома, в зале или в поездке.</p>
+              <ul class="chips"><li>Пресс</li><li>Осанка</li><li>Танцы</li><li>Медитации</li></ul></div>
+          </div>
+        </article>
+        <article class="tile reveal" id="t-meet">
+          <div class="tile__media"><video data-src="photos/clip-meet.mp4" poster="photos/clip-meet.jpg" muted loop playsinline preload="none" aria-label="Встреча клуба в Самаре"></video><span class="tile__tag">Встреча в Самаре</span></div>
+          <div class="tile__body"><span class="tile__n">02</span><h3>Встречи вживую</h3><p>Майами, Самара, Москва — собираемся в разных городах: программа, разговоры, новые подруги и знакомства.</p></div>
+        </article>
+        <article class="tile reveal" id="t-online">
+          <div class="tile__media"><img src="photos/stock-online.jpg" alt="Девушка на видеосозвоне с подругами" loading="lazy" style="object-position:50% 40%"></div>
+          <div class="tile__body"><span class="tile__n">03</span><h3>Онлайн-встречи и чат</h3><p>Созвоны в Zoom и общий чат, где всегда поддержат и ответят.</p></div>
+        </article>
+        <article class="tile reveal">
+          <div class="tile__media"><img src="photos/stock-journal.jpg" alt="Дневник и чашка кофе" loading="lazy"></div>
+          <div class="tile__body"><span class="tile__n">04</span><h3>Челленджи с подарками</h3><p>«4 недели для себя», «Карта желаний», «Дневник эмоций». Самой активной — приз.</p></div>
+        </article>
+        <article class="tile reveal">
+          <div class="tile__media"><img src="photos/stock-food.jpg" alt="Смузи-боул с ягодами" loading="lazy"></div>
+          <div class="tile__body"><span class="tile__n">05</span><h3>Питание без диет</h3><p>Рецепты, привычки и чек-листы: еда как источник энергии и красоты.</p></div>
+        </article>
+        <article class="tile reveal" id="t-speakers">
+          <div class="tile__media"><img src="photos/tile-speakers.jpg" alt="Спикер выступает на встрече клуба" loading="lazy" style="object-position:50% 25%"></div>
+          <div class="tile__body"><span class="tile__n">06</span><h3>Лекции спикеров</h3><p>Приглашаем экспертов на темы, которые волнуют женщин. Выбираем их вместе с участницами.</p>
+            <ul class="chips"><li>Сексолог</li><li>Нутрициолог</li><li>Психолог</li><li>Женское здоровье</li></ul></div>
+        </article>
+        <article class="tile reveal">
+          <div class="tile__media"><img src="photos/stock-picks.jpg" alt="Книги, цветы и чашка кофе" loading="lazy"></div>
+          <div class="tile__body"><span class="tile__n">07</span><h3>Подборки и чек-листы</h3><p>Любимые книги, средства и места Анастасии, советы для мам и готовые чек-листы на каждый день.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec join" id="join" aria-labelledby="join-h">
+    <div class="wrap join__grid">
+      <div class="reveal">
+        <h2 id="join-h">Как вступить. <em class="foil">Три шага, и вы внутри.</em></h2>
+        <ol class="steps">
+          <li><b>Откройте бота клуба</b><span><a href="https://t.me/SmelovaNastasiBot" target="_blank" rel="noopener">@SmelovaNastasiBot</a> расскажет о клубе и покажет форматы подписки.</span></li>
+          <li><b>Выберите срок и оплатите</b><span>Оплата проходит на защищённой странице платёжного сервиса.</span></li>
+          <li><b>Получите приглашение</b><span>Бот сразу пришлёт ссылку в закрытый канал клуба.</span></li>
+        </ol>
+      </div>
+      <figure class="join__ph reveal" style="margin:0"><img src="photos/join-banner.jpg" alt="Анастасия Смелова" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__head reveal">
+      <div>
+        <h2 id="close-h">Вступайте в <em class="foil">женский клуб</em></h2>
+        <p>Дружба, встречи и вдохновение для женщин по всему миру.</p>
+      </div>
+      <a class="btn btn--gold" href="https://t.me/SmelovaNastasiBot" target="_blank" rel="noopener">Вступить в клуб <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+    <figure class="closing__ph reveal" style="margin:0"><img src="photos/closing-group.jpg" alt="Участницы женского клуба вместе на встрече" loading="lazy"></figure>
+    <div class="footer glass">
+      <div class="footer__about">
+        <a class="logo" href="#top"><img src="icons/logo.png" alt="">Женский клуб</a>
+        <p>Закрытое сообщество Анастасии Смеловой.</p>
+      </div>
+      <div><h3>Клуб</h3><ul><li><a href="#anastasia">Об Анастасии</a></li><li><a href="#inside">Внутри клуба</a></li><li><a href="#join">Как вступить</a></li></ul></div>
+      <div><h3>Telegram</h3><ul><li><a href="https://t.me/SmelovaNastasiBot" target="_blank" rel="noopener">Бот клуба</a></li><li><a href="https://t.me/SmelovaNastasi" target="_blank" rel="noopener">Канал Анастасии</a></li></ul></div>
+      <div><h3>Связаться</h3><ul><li><a href="mailto:smelova.pr@gmail.com"><small>Сотрудничество</small>smelova.pr@gmail.com</a></li></ul></div>
+      <p class="copy">© 2026 Женский клуб Анастасии Смеловой · Стоковые фото: Unsplash, Shixart1985 (CC BY 2.0)</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Быстрое действие">
+  <a class="btn btn--gold" href="https://t.me/SmelovaNastasiBot" target="_blank" rel="noopener">Вступить в клуб</a>
+</nav>
+
+<script>
+(() => {
+  const nav = document.getElementById('nav'), burger = nav.querySelector('.burger');
+  burger.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('.nav__links a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false');
+  }));
+  const items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { items.forEach(el => el.classList.add('in')); return; }
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  items.forEach(el => io.observe(el));
+})();
+
+/* кнопка внизу экрана на телефоне: появляется после первого экрана и прячется, когда видны другие кнопки «Вступить» */
+(() => {
+  const bar = document.querySelector('.actionbar');
+  if (!bar || !('IntersectionObserver' in window)) { bar && bar.classList.add('show'); return; }
+  const others = [document.querySelector('.hero__btns'), document.querySelector('.closing__head'), document.querySelector('.footer')].filter(Boolean);
+  const vis = new Set();
+  const io = new IntersectionObserver(es => {
+    es.forEach(e => e.isIntersecting ? vis.add(e.target) : vis.delete(e.target));
+    const past = window.scrollY > window.innerHeight * 0.6;
+    bar.classList.toggle('show', past && vis.size === 0);
+  });
+  others.forEach(el => io.observe(el));
+  window.addEventListener('scroll', () => {
+    const past = window.scrollY > window.innerHeight * 0.6;
+    bar.classList.toggle('show', past && vis.size === 0);
+  }, { passive: true });
+})();
+
+/* видео грузятся и играют только когда блок на экране; ушли с экрана — пауза */
+(() => {
+  const vids = document.querySelectorAll('video[data-src]');
+  if (!vids.length) return;
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const load = v => { if (!v.src) { v.src = v.dataset.src; v.load(); } };
+  if (!('IntersectionObserver' in window)) { vids.forEach(load); return; }
+  const near = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { load(e.target); near.unobserve(e.target); }
+  }), { rootMargin: '400px 0px' });
+  const seen = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting && !still) { load(v); v.play().catch(() => {}); } else { v.pause(); }
+  }), { threshold: 0.35 });
+  vids.forEach(v => { near.observe(v); seen.observe(v); });
+})();
+</script>
+</body>
+</html>
